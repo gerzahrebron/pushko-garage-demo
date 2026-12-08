@@ -1,0 +1,20 @@
+Pushko Garage — демо-лендинг
+
+Содержимое: index.html, styles.css, app.js, assets/.
+Откройте index.html или разместите файлы на статическом хостинге.
+Шрифты Manrope и Oswald загружаются с Google Fonts. Если сеть недоступна, используются системные шрифты.
+
+Контент основан на предоставленном скриншоте профиля: Кобрин; пескоструйная чистка; антикоррозийная обработка днища; порошковая покраска дисков; телефон +375 29 283-69-70; Instagram @pushko_garage; гарантия 5 лет.
+Точные условия гарантии, сроки, стоимость и адрес не были предоставлены и на сайте не выдумывались.
+
+Форма демонстрационная: выбирает услугу, проверяет имя и телефон, принимает до 5 фотографий по 10 МБ и показывает локальный предпросмотр заявки. Ничего не отправляет и не сохраняет. Контакты телефона и Instagram активны.
+
+Иллюстрации созданы встроенным инструментом image_gen, не являются фотографиями работ Pushko Garage.
+Сохранённые в проекте ассеты: assets/hero.jpg и assets/services.jpg. Изображения оптимизированы в JPEG. assets/logo.png — отдельный логотип, подготовленный инструментом image_gen на основе предоставленного образца. Полный скриншот профиля не публикуется.
+
+Промпт hero.jpg:
+Use case: photorealistic-natural. Asset type: wide cinematic website hero for Pushko Garage, Belarusian automotive sandblasting, underbody corrosion protection and wheel powder coating shop. Primary request: premium authentic editorial automotive workshop photograph, wide 16:9 horizontal framing. A graphite gray vintage Mercedes W124 sedan raised high on a real hydraulic two-post vehicle lift, seen from dramatic low three-quarter front angle, underbody visible; a single professional technician wearing full sandblasting protective coveralls, hood respirator and gloves working near the underside on the far right. Hard white overhead strip lights and light airborne dust in deep industrial workshop, charcoal black and steel gray palette with neutral highlights, photorealistic rich metallic textures. Composition: keep leftmost 45 percent of frame very dark and relatively calm for overlaid white Russian website heading, focus the car, worker and light in right half. No text, no logos, no watermark, no graphic overlays. Competent safe workshop practice, believable vehicle lift and realistic car proportions. This is illustrative demo artwork, not a photograph of the actual business.
+
+Промпт services.jpg:
+Use case: photorealistic-natural. Asset type: a single automotive service photo contact sheet for website assets, exact wide 3:1 aspect ratio, three equally sized square photographs placed side by side, no borders and no text. All three are ultra realistic premium editorial photographs with neutral cool graphite tones, hard workshop lighting and detailed metal textures. LEFT THIRD: close up of professional abrasive sandblasting nozzle held by a worker in protective gloves and sleeves, removing brown rust from an old car chassis steel part, metal transitions to clean silver, airborne fine grit, dark workshop. CENTER THIRD: close up of the underside of an automobile on a lift freshly coated in deep black anti corrosion underseal, gloved technician using a protective coating spray gun, textured protective finish, realistic suspension components. RIGHT THIRD: a beautiful newly powder coated graphite silver multi spoke automobile alloy wheel with no brand center, sitting upright on a clean industrial table with two additional wheels softly blurred behind, premium metallic finish. Crop each scene with the main subject centered in its own one third tile. No logos, no text, no watermark. Technically plausible automotive maintenance, illustrative demo photography.
+

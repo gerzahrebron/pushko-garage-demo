@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Pushko Garage, Кобрин. Пескоструйная чистка, антикоррозийная обработка днища и порошковая покраска дисков. Гарантия 5 лет.">
+  <title>Pushko Garage — пескоструй и антикор в Кобрине</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 3 5-2 2c1.6 3.2 2.8 4.4 6 6l2-2 5 3c-1 4-3 5-6 4C8.5 18.8 5.2 15.5 3 9 2 6 3 4 7 3Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6c0 5-5 8-9 10-4-2-9-5-9-10V6l9-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 6h5l2-3h4l2 3h5v15H3V6Z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5Z"/><path d="M14 2v6h5M8 12h8M8 16h6"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="m12 2 0 7m9.5 0-6.7 2M18 20l-4.3-5.5M6 20l4.3-5.5M2.5 9l6.7 2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="m8 12 7-7a4 4 0 0 1 6 6L10 22a6 6 0 0 1-8-8L13 3"/><path d="m5 16 10-10"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Pushko Garage — на главную">
+        <span class="brand-emblem"><img src="assets/logo.png" alt="" width="256" height="256"></span>
+        <span class="brand-name">PUSHKO<span>GARAGE</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#approach">Как работаем</a><a href="#questions">Вопросы</a><a href="#contacts">Контакты</a></nav>
+      <div class="header-contact"><span class="location"><svg class="icon"><use href="#i-pin"/></svg>Кобрин</span><a class="phone" href="tel:+375292836970">+375 29 283-69-70</a></div>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Мобильная навигация" hidden><a href="#services">Услуги</a><a href="#approach">Как работаем</a><a href="#questions">Вопросы</a><a href="#contacts">Контакты</a><a href="tel:+375292836970">+375 29 283-69-70</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/hero.jpg" alt="Автомобиль на подъёмнике в мастерской — иллюстрация услуг" fetchpriority="high" width="1672" height="941">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="hero-intro">Мастерская защиты и восстановления металла</p>
+        <h1 id="hero-title">Ржавчине<br>здесь не место.</h1>
+        <p class="hero-description">Пескоструй, антикор днища и порошковая покраска дисков. Даём металлу новую жизнь в Кобрине.</p>
+        <div class="hero-actions"><a class="button button-white" href="#estimate">Обсудить стоимость</a><a class="button button-outline" href="#estimate" data-focus-photo><svg class="icon"><use href="#i-camera"/></svg>Отправить фото</a></div>
+        <div class="hero-bottom"><div class="hero-note"><svg class="icon"><use href="#i-shield"/></svg><p><strong>Сначала подготовка.<br>Потом защита.</strong><span>Внимание к тому, что под покрытием</span></p></div><div class="warranty-stamp"><strong>5<span>лет</span></strong><p>гарантии<br>на антикор</p></div></div>
+      </div>
+      <div class="hero-caption">Иллюстрация для демо</div>
+    </section>
+    <div class="service-strip"><div class="container strip-inner"><span>Пескоструйная чистка</span><span>Антикоррозийная обработка</span><span>Порошковая покраска дисков</span></div></div>
+
+    <section id="services" class="services section">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">Услуги Pushko Garage</p><h2>Чистим. Защищаем.<br>Преображаем.</h2></div><p class="section-lead">Три направления — одна задача:<br>сохранить металл и вернуть ему<br>аккуратный вид.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-image"><img class="tile tile-first" src="assets/services.jpg" alt="Пескоструйная очистка металлической детали" loading="lazy" width="2172" height="724"><span class="image-label">Подготовка металла</span></div><div class="service-body"><h3>Пескоструйная<br> чистка</h3><p>Убираем ржавчину и старое покрытие. Готовим металл к дальнейшей обработке.</p><button class="service-more" data-service="sandblast">Об услуге<span class="round-icon"><svg class="icon"><use href="#i-plus"/></svg></span></button></div></article>
+          <article class="service-card"><div class="service-image"><img class="tile tile-second" src="assets/services.jpg" alt="Защитная обработка днища автомобиля" loading="lazy" width="2172" height="724"><span class="image-label">Защита от коррозии</span></div><div class="service-body"><h3>Антикоррозийная<br> обработка днища</h3><p>Защищаем днище от влаги, соли и дорожных реагентов. С гарантией 5 лет.</p><button class="service-more" data-service="underbody">Об услуге<span class="round-icon"><svg class="icon"><use href="#i-plus"/></svg></span></button></div></article>
+          <article class="service-card"><div class="service-image"><img class="tile tile-third" src="assets/services.jpg" alt="Автомобильный диск с порошковым покрытием" loading="lazy" width="2172" height="724"><span class="image-label">Обновление дисков</span></div><div class="service-body"><h3>Порошковая<br> покраска дисков</h3><p>Обновляем покрытие дисков. Обсудим цвет и подготовку под ваш комплект.</p><button class="service-more" data-service="wheels">Об услуге<span class="round-icon"><svg class="icon"><use href="#i-plus"/></svg></span></button></div></article>
+        </div>
+        <p class="photo-footnote">Изображения услуг — иллюстрации для демо.</p>
+      </div>
+    </section>
+
+    <section id="approach" class="approach">
+      <div class="container approach-layout">
+        <div class="approach-copy"><p class="eyebrow">То, что не видно снаружи</p><h2>Хороший антикор<br>начинается<br> с чистого металла.</h2><p>Защитное покрытие — финальный этап. До него важно оценить состояние днища, убрать коррозию и подготовить поверхность.</p><a class="text-link" href="#estimate">Обсудить состояние автомобиля</a></div>
+        <div class="approach-visual"><div class="underbody-image"><img class="tile tile-second" src="assets/services.jpg" alt="Подготовленное и обработанное днище автомобиля" loading="lazy" width="2172" height="724"></div><div class="guarantee-card"><svg class="icon"><use href="#i-shield"/></svg><div><strong>5 лет гарантии</strong><p>Условия и объём работ уточним<br>при осмотре автомобиля.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="process section"><div class="container"><div class="section-heading"><div><p class="eyebrow">Как всё проходит</p><h2>Понятно на каждом этапе.</h2></div><p class="section-lead">Начните с фото.<br>Дальше разберёмся вместе.</p></div><ol class="process-list"><li><span class="step-number">1</span><h3>Покажите задачу</h3><p>Пришлите фото автомобиля, днища, дисков или деталей.</p></li><li><span class="step-number">2</span><h3>Обсудим работу</h3><p>Уточним состояние, подготовку, стоимость и удобное время.</p></li><li><span class="step-number">3</span><h3>Подготовим металл</h3><p>Подберём обработку под конкретную деталь и её состояние.</p></li><li><span class="step-number">4</span><h3>Нанесём покрытие</h3><p>Завершим работу и расскажем об уходе за покрытием.</p></li></ol></div></section>
+
+    <section id="estimate" class="estimate section"><div class="container estimate-layout">
+      <div class="estimate-main"><p class="eyebrow">Начнём с вашего автомобиля</p><h2>Покажите фото.<br>Обсудим решение.</h2><p class="estimate-description">Выберите услугу и добавьте фото — так будет проще понять объём работ.</p>
+        <form id="estimate-form" novalidate>
+          <div class="form-grid"><label>Ваше имя<input name="name" autocomplete="name" placeholder="Как к вам обращаться" maxlength="80" required></label><label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+375 __ ___-__-__" maxlength="30" required></label><label>Услуга<span class="select-wrap"><select name="service" id="service-select"><option value="Пескоструйная чистка">Пескоструйная чистка</option><option value="Антикор днища">Антикор днища</option><option value="Порошковая покраска дисков">Порошковая покраска дисков</option><option value="Нужна консультация">Нужна консультация</option></select></span></label><label>Автомобиль или деталь<input name="car" placeholder="Например, Audi A6, днище" maxlength="120"></label></div>
+          <label class="upload-label" for="photos"><svg class="icon"><use href="#i-clip"/></svg><span><strong>Добавить фотографии</strong><small>До 5 фото · JPG, PNG или WebP · до 10 МБ каждое</small></span><input id="photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
+          <ul id="file-list" class="file-list" aria-label="Прикреплённые фотографии"></ul>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="button button-dark form-submit">Посмотреть заявку</button>
+          <p class="demo-note">Демо-форма: покажет вашу заявку перед отправкой. Данные и фото никуда не отправляются.</p>
+        </form>
+      </div>
+      <aside class="contact-card" id="contacts"><div><span class="contact-card-label">На связи в Кобрине</span><h3>Есть вопросы?<br>Давайте обсудим.</h3><p>Расскажите, что нужно обработать.<br>Подскажем, с чего начать.</p><a class="contact-big-phone" href="tel:+375292836970">+375 29<br>283-69-70</a><a class="social-link" href="https://www.instagram.com/pushko_garage/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-instagram"/></svg>@pushko_garage</a></div><div class="contact-card-bottom"><span>Pushko Garage</span><span>Кобрин, Беларусь</span></div></aside>
+    </div></section>
+
+    <section id="questions" class="faq section"><div class="container faq-layout"><div><p class="eyebrow">Перед записью</p><h2>Частые<br> вопросы.</h2><p>Осталось что-то уточнить?<br><a class="text-link" href="tel:+375292836970">Позвоните нам</a></p></div><div class="faq-items"><details><summary>Можно ли узнать стоимость по фото?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Фото помогут предварительно оценить задачу. Окончательный объём работ и стоимость обсуждаются после оценки состояния автомобиля или детали.</p></details><details><summary>Что входит в гарантию 5 лет?<svg class="icon"><use href="#i-plus"/></svg></summary><p>В профиле Pushko Garage указана гарантия 5 лет. Точные условия гарантии на антикор, её объём и рекомендации по уходу необходимо уточнить у мастерской до начала работ.</p></details><details><summary>Какие фото лучше прислать?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Общий вид автомобиля или детали и несколько крупных планов проблемных мест. Для антикора полезны фото днища, порогов и арок, для покраски — фото каждого диска.</p></details><details><summary>Как записаться и найти мастерскую?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Позвоните по номеру <a href="tel:+375292836970">+375 29 283-69-70</a> или напишите в Instagram <a href="https://www.instagram.com/pushko_garage/" target="_blank" rel="noopener noreferrer">@pushko_garage</a>. Мастерская находится в Кобрине; точный адрес и время визита уточните при записи.</p></details></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-top"><a class="footer-brand" href="#">PUSHKO GARAGE</a><p>Пескоструй. Антикор. Покраска дисков.</p><a class="footer-instagram" href="https://www.instagram.com/pushko_garage/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon"><use href="#i-instagram"/></svg></a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Pushko Garage</span><span>Демо-концепт сайта · изображения сгенерированы</span></div></footer>
+  <a class="mobile-call" href="tel:+375292836970"><svg class="icon"><use href="#i-phone"/></svg>Позвонить в Pushko Garage</a>
+  <dialog id="service-dialog" class="service-dialog"><button class="dialog-close" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">Услуги Pushko Garage</p><h2 id="dialog-title"></h2><p id="dialog-description"></p><ul id="dialog-items"></ul><button id="dialog-cta" class="button button-dark">Обсудить работу</button></dialog>
+  <dialog id="preview-dialog" class="preview-dialog"><button class="dialog-close" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button><p class="eyebrow">Предпросмотр заявки</p><h2>Всё готово к обсуждению.</h2><dl id="request-preview"></dl><p class="preview-explanation">Это демо: заявка не отправлена. Чтобы связаться с мастерской, позвоните или откройте Instagram и отправьте фотографии в сообщении.</p><div class="preview-actions"><a class="button button-dark" href="tel:+375292836970">Позвонить</a><a class="button button-light" href="https://www.instagram.com/pushko_garage/" target="_blank" rel="noopener noreferrer">Открыть Instagram</a></div></dialog>
+</body>
+</html>
